@@ -106,11 +106,11 @@
             "id": 627727693,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T21:16:16Z",
-            "open_issues": 264,
+            "last_commit": "2026-12-01T00:44:04Z",
+            "open_issues": 263,
             "owner": "axolotl-ai-cloud",
             "repo": "axolotl",
-            "stars": 12756,
+            "stars": 12761,
             "topics": [
               "fine-tuning",
               "llm"
@@ -140,7 +140,7 @@
             "open_issues": 303,
             "owner": "NVIDIA-NeMo",
             "repo": "Guardrails",
-            "stars": 7607,
+            "stars": 7617,
             "topics": [
               "agents",
               "generative-ai",
@@ -173,11 +173,11 @@
             "id": 612354784,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-29T21:07:43Z",
-            "open_issues": 2709,
+            "last_commit": "2026-12-01T03:26:24Z",
+            "open_issues": 2719,
             "owner": "ggml-org",
             "repo": "llama.cpp",
-            "stars": 136626,
+            "stars": 136826,
             "topics": [
               "ggml"
             ]
@@ -196,11 +196,11 @@
             "id": 541269386,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-26T10:14:53Z",
-            "open_issues": 371,
+            "last_commit": "2026-11-30T14:28:28Z",
+            "open_issues": 372,
             "owner": "ggml-org",
             "repo": "whisper.cpp",
-            "stars": 55665,
+            "stars": 55719,
             "topics": [
               "inference",
               "openai",
@@ -234,7 +234,7 @@
             "open_issues": 31,
             "owner": "yoheinakajima",
             "repo": "babyagi",
-            "stars": 22362,
+            "stars": 22361,
             "topics": []
           },
           "first_seen": "2026-08-28T23:00:25.566Z"
@@ -280,7 +280,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T18:09:39Z",
-            "open_issues": 125,
+            "open_issues": 129,
             "owner": "apache",
             "repo": "burr",
             "stars": 2611,
@@ -321,11 +321,11 @@
             "id": 669420857,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T14:14:38Z",
-            "open_issues": 188,
+            "last_commit": "2026-12-01T02:54:28Z",
+            "open_issues": 181,
             "owner": "ModelTC",
             "repo": "LightLLM",
-            "stars": 4379,
+            "stars": 4380,
             "topics": [
               "deep-learning",
               "gpt",
@@ -356,11 +356,11 @@
             "id": 689299900,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T17:25:53Z",
-            "open_issues": 532,
+            "last_commit": "2026-12-01T03:40:53Z",
+            "open_issues": 515,
             "owner": "langwatch",
             "repo": "langwatch",
-            "stars": 5059,
+            "stars": 5061,
             "topics": [
               "agent-testing",
               "ai",
@@ -395,7 +395,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T18:09:39Z",
-            "open_issues": 125,
+            "open_issues": 129,
             "owner": "apache",
             "repo": "burr",
             "stars": 2611,
@@ -431,7 +431,7 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T09:47:06Z",
-            "open_issues": 193,
+            "open_issues": 197,
             "owner": "apache",
             "repo": "hamilton",
             "stars": 2637,
@@ -478,10 +478,10 @@
             "language": "Cuda",
             "license": "MIT",
             "last_commit": "2025-06-26T17:03:40Z",
-            "open_issues": 233,
+            "open_issues": 236,
             "owner": "karpathy",
             "repo": "llm.c",
-            "stars": 31583,
+            "stars": 31592,
             "topics": []
           },
           "first_seen": "2026-08-28T23:00:25.566Z"
@@ -502,7 +502,7 @@
             "open_issues": 83,
             "owner": "karpathy",
             "repo": "minGPT",
-            "stars": 25066,
+            "stars": 25068,
             "topics": []
           },
           "first_seen": "2026-08-28T23:00:25.566Z"
@@ -526,7 +526,7 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T09:47:06Z",
-            "open_issues": 193,
+            "open_issues": 197,
             "owner": "apache",
             "repo": "hamilton",
             "stars": 2637,
@@ -573,10 +573,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-10-27T09:50:16Z",
-            "open_issues": 946,
+            "open_issues": 947,
             "owner": "FlagOpen",
             "repo": "FlagEmbedding",
-            "stars": 12369,
+            "stars": 12376,
             "topics": [
               "embeddings",
               "information-retrieval",
@@ -668,7 +668,7 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T09:47:06Z",
-            "open_issues": 193,
+            "open_issues": 197,
             "owner": "apache",
             "repo": "hamilton",
             "stars": 2637,
@@ -788,7 +788,7 @@
             "open_issues": 358,
             "owner": "guidance-ai",
             "repo": "guidance",
-            "stars": 21832,
+            "stars": 21831,
             "topics": []
           },
           "first_seen": "2026-08-28T23:00:25.566Z"
@@ -809,7 +809,7 @@
             "open_issues": 53,
             "owner": "1rgs",
             "repo": "jsonformer",
-            "stars": 4936,
+            "stars": 4935,
             "topics": []
           },
           "first_seen": "2026-08-28T23:00:25.566Z"
@@ -826,11 +826,11 @@
             "id": 740303686,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T21:08:19Z",
-            "open_issues": 7550,
+            "last_commit": "2026-12-01T03:42:03Z",
+            "open_issues": 7561,
             "owner": "sgl-project",
             "repo": "sglang",
-            "stars": 39184,
+            "stars": 39226,
             "topics": [
               "attention",
               "blackwell",
@@ -859,7 +859,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:15:47.716Z",
+    "last_updated": "2026-12-01T03:47:49.800Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of open source repositories for AI Engineers",
